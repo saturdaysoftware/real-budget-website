@@ -1,0 +1,131 @@
+/* Real Budget's small website: the app's own teal and mint, on the app's window background. */
+:root {
+  --teal: #1a464d;
+  --teal-deep: #163b42;
+  --mint: #6fd6c8;
+  --mint-ink: #1e897f;
+  --bg: #f4f7f6;
+  --ink: #17262a;
+  --ink-2: #4a5b5f;
+  --line: #d9e3e1;
+  color-scheme: light dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px 24px;
+}
+
+h1 {
+  font-size: 40px;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin: 0 0 16px;
+}
+
+h2 {
+  font-size: 21px;
+  margin: 36px 0 8px;
+  color: var(--teal);
+}
+
+p,
+ul {
+  margin: 0 0 12px;
+  max-width: 66ch;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.lede {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.meta {
+  color: var(--ink-2);
+  font-size: 15px;
+}
+
+a {
+  color: var(--mint-ink);
+  text-underline-offset: 2px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--mint);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.store {
+  display: inline-block;
+  margin: 8px 0 4px;
+  padding: 12px 22px;
+  border-radius: 10px;
+  background: var(--teal);
+  color: #fff;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.store:hover {
+  background: var(--teal-deep);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f2226;
+    --ink: #e6efed;
+    --ink-2: #a8bbb8;
+    --line: #23403f;
+    --mint-ink: var(--mint);
+  }
+
+  h2 {
+    color: var(--mint);
+  }
+
+  .store {
+    background: var(--mint);
+    color: var(--teal-deep);
+  }
+
+  .store:hover {
+    background: #8fe3d7;
+  }
+}
+
+/* What's coming: each status a short heading, each item a card */
+.coming ul { list-style: none; padding: 0; margin: 12px 0 0; max-width: none; }
+.coming li { margin: 0 0 12px; padding: 16px 20px; border: 1px solid var(--line); border-radius: 12px; }
+.coming h3 { margin: 0 0 4px; font-size: 18px; }
+.coming li p { margin: 0; }
+.coming-what { color: var(--ink-2); font-size: 15px; margin-top: -4px; }
+.suggest { margin-top: 40px; }
+
+/* Privacy: "On this page", its sections at a glance */
+.on-page {
+  margin: 0 0 8px;
+  padding: 16px 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.on-page p { margin: 0 0 8px; font-weight: 650; }
+.on-page ol { margin: 0; padding-left: 1.3em; columns: 2 16em; column-gap: 32px; }
+.on-page li { margin: 0 0 6px; break-inside: avoid; }
+h2[id] { scroll-margin-top: 84px; }

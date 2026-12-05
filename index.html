@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Real Budget: budget on your timeline, on your terms</title>
+  <meta name="description" content="Start a budget whenever you want, like the day you get paid or the 1st of the month, and close it when you choose. Accounts, credit cards, bills, stocks and shares, and reports, all kept on your own Windows PC." />
+  <meta name="theme-color" content="#163b42" />
+  <link rel="icon" href="icon.png" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="chrome.css" />
+  <script src="tour.js" defer></script>
+  <script src="timeline.js" defer></script>
+  <script src="chrome.js" defer></script>
+</head>
+<body>
+  <a class="site-skip" href="#tour">Skip to the tour</a>
+  <!-- site-bar -->
+  <header class="site-bar on-hero">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Site"><a href="#tour">Tour</a><a href="docs/">Guides</a><a href="coming.html">What's coming</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></nav>
+    <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+    <button class="site-menu" type="button" aria-expanded="false" aria-controls="site-nav"><span></span>Menu</button>
+  </header>
+  <!-- /site-bar -->
+
+  <div class="hero">
+
+    <div class="hero-body">
+      <div class="hero-copy">
+        <div class="paydays rhythms" role="group" aria-label="How often you budget">
+          <button type="button" data-kind="weekly">Weekly</button><button type="button" class="now" data-kind="fortnightly" aria-pressed="true">Every two weeks</button><button type="button" data-kind="monthly">Monthly</button><button type="button" data-kind="whenever">Whenever you want</button>
+        </div>
+        <h1>Budget on your timeline,<br />on your terms.</h1>
+        <p class="lede">Real Budget doesn't reset on the 1st. Start a budget whenever you want, tell your money where to go,
+          and close it when you're ready for the next. It all stays on your computer.</p>
+        <div class="get">
+          <a class="get-btn" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span><b>Get Real Budget</b><small>Free from the Microsoft Store</small></span>
+          </a>
+          <p>For Windows 10 and 11.<br />No account, no subscription, no ads.</p>
+        </div>
+      </div>
+
+      <figure class="payday" id="tl" aria-label="A budget that starts when you want and runs as long as you choose: all of it goes into envelopes">
+        <div class="pd-head">
+          <span class="pd-name" id="tl-name">Second half of November</span>
+          <span class="pd-date" id="tl-date">14 to 27 November</span>
+        </div>
+        <div class="tl-strip" aria-hidden="true">
+          <div class="tl-track" id="tl-track"></div>
+          <div class="tl-ends"><span>1 Nov</span><span>Your budgets this month</span><span>30 Nov</span></div>
+        </div>
+        <div class="pd-deposit" id="pd-deposit">
+          <span class="pd-dot" aria-hidden="true"></span>
+          <span id="pd-src">Pay</span>
+          <span class="pd-amt" id="pd-amt">+5,800.00</span>
+        </div>
+        <div class="pd-ready">
+          <span class="pd-label">Ready to budget</span>
+          <span class="pd-big" id="pd-ready">0.00</span>
+          <span class="pd-done" id="pd-done">All your money is in envelopes</span>
+        </div>
+        <ul class="pd-rows" id="pd-rows"></ul>
+        <button type="button" class="pd-again" id="pd-again">Play it again</button>
+      </figure>
+    </div>
+    <a class="scroll-cue" href="#tour" aria-label="Take the tour"><span></span></a>
+  </div>
+
+  <main>
+    <section class="tour" id="tour" aria-labelledby="tour-title">
+      <h2 class="visually-hidden" id="tour-title">A tour of Real Budget</h2>
+
+      <div class="stage-col" aria-hidden="true">
+        <div class="pin">
+        <div class="window" id="window">
+          <div class="titlebar">
+            <img src="icon.png" alt="" width="16" height="16" />
+            <span class="title">Real Budget <b id="screen-name">Budget</b></span>
+            <span class="controls"><i></i><i></i><i></i></span>
+          </div>
+          <div class="viewport">
+            <div class="stage" id="stage">
+              <img data-shot="budget" src="shots/1-budget.png" alt="" width="1920" height="1080" />
+              <img data-shot="add" src="shots/7-add-transaction.png" alt="" width="1920" height="1080" loading="lazy" />
+              <img data-shot="account" src="shots/2-account.png" alt="" width="1920" height="1080" loading="lazy" />
+              <img data-shot="card" src="shots/5-credit-card.png" alt="" width="1920" height="1080" loading="lazy" />
+              <img data-shot="schedules" src="shots/6-schedules.png" alt="" width="1920" height="1080" loading="lazy" />
+              <img data-shot="invest" src="shots/4-investments.png" alt="" width="1920" height="1080" loading="lazy" />
+              <img data-shot="reports" src="shots/3-reports.png" alt="" width="1920" height="1080" loading="lazy" />
+              <img data-shot="dark" src="shots/8-budget-dark.png" alt="" width="1920" height="1080" loading="lazy" />
+              <div class="spot" id="spot"></div>
+            </div>
+          </div>
+          <div class="progress"><span id="progress"></span></div>
+        </div>
+        </div>
+      </div>
+
+      <div class="steps">
+        <article class="step" data-shot="budget" data-screen="Budget" data-focus="440,130,1400,400">
+          <p class="kicker">Your timeline</p>
+          <h3>Start a budget whenever you want</h3>
+          <p>Every week, every two weeks, once a month, or the day a client pays: start one when it suits you. Each one
+            sits in its own tab, and what's left over carries into the next.</p>
+          <img class="inline-shot" src="shots/1-budget.png" alt="The November pay budget, with 877.30 ready to budget" width="1920" height="1080" loading="lazy" />
+        </article>
+
+        <article class="step" data-shot="budget" data-screen="Budget" data-focus="450,545,1380,535">
+          <p class="kicker">Zero-based envelope budgeting</p>
+          <h3>Bills first, then everyday, then saving up</h3>
+          <p>New budgets start with the envelopes most households use: rent, utilities, food, transport,
+            savings. Rename them, add your own, and see what's budgeted, spent and still available in each.</p>
+          <img class="inline-shot" src="shots/1-budget.png" alt="Bills envelopes with budgeted, spent and available amounts" width="1920" height="1080" loading="lazy" />
+        </article>
+
+        <article class="step" data-shot="add" data-screen="Add transaction" data-focus="480,75,960,930">
+          <p class="kicker">As you spend</p>
+          <h3>Adding a purchase takes seconds</h3>
+          <p>Press <kbd>N</kbd> anywhere. Type the amount, who you paid and what it was for. Rules remember the
+            envelope for payees you see often, so most of the time it's already filled in.</p>
+          <img class="inline-shot" src="shots/7-add-transaction.png" alt="The Add transaction form, filled in for the supermarket" width="1920" height="1080" loading="lazy" />
+        </article>
+
+        <article class="step" data-shot="account" data-screen="Chequing" data-focus="410,30,1460,560">
+          <p class="kicker">Your accounts</p>
+          <h3>Every account, balanced to the cent</h3>
+          <p>Chequing, savings, cash and loans, each with a running balance, what's cleared and what's coming up.
+            Bring in your bank's CSV or OFX file, then reconcile against the statement.</p>
+          <img class="inline-shot" src="shots/2-account.png" alt="The chequing account register with an upcoming payment" width="1920" height="1080" loading="lazy" />
+        </article>
+
+        <article class="step" data-shot="card" data-screen="Credit card" data-focus="400,30,1180,330">
+          <p class="kicker">Credit cards</p>
+          <h3>Know what you owe, and what's left</h3>
+          <p>Every card shows the balance owed and the credit you have left, and card spending comes out of the
+            right envelope the moment you buy, not when the bill arrives.</p>
+          <img class="inline-shot" src="shots/5-credit-card.png" alt="A credit card owing 6,603.90 with available credit" width="1920" height="1080" loading="lazy" />
+        </article>
+
+        <article class="step" data-shot="schedules" data-screen="Schedules" data-focus="510,30,1290,700">
+          <p class="kicker">Bills ahead</p>
+          <h3>Salary, rent and the phone bill, on time</h3>
+          <p>Schedules know what comes round every month. They show up before they're due, and one press adds
+            them when they happen.</p>
+          <img class="inline-shot" src="shots/6-schedules.png" alt="Schedules for phone and internet, salary and rent" width="1920" height="1080" loading="lazy" />
+        </article>
+
+        <article class="step" data-shot="invest" data-screen="Brokerage" data-focus="410,190,1440,700">
+          <p class="kicker">Stocks and shares</p>
+          <h3>Your stocks and shares, with prices brought in for you</h3>
+          <p>See gains, dividends and fees over time, and fixed deposits with the interest worked out. Prices come
+            in from:</p>
+          <ul class="exchanges">
+            <li><b>Trinidad and Tobago and Barbados Stock Exchanges:</b> automatically, nothing to sign up for</li>
+            <li><b>Crypto:</b> Bitcoin and thousands of other coins, from CoinGecko, nothing to sign up for</li>
+            <li><b>NYSE, Nasdaq, London, Toronto and more:</b> with your own free Alpha Vantage key</li>
+            <li><b>Anywhere else:</b> type the price yourself</li>
+          </ul>
+          <img class="inline-shot" src="shots/4-investments.png" alt="A brokerage account's worth over the past year" width="1920" height="1080" loading="lazy" />
+        </article>
+
+        <article class="step" data-shot="reports" data-screen="Reports" data-focus="410,250,1460,640">
+          <p class="kicker">Reports</p>
+          <h3>See where the money went</h3>
+          <p>Money in and out by month, spending by envelope, net worth and your past budgets side by side. Make
+            your own reports, print them, or export to Excel.</p>
+          <img class="inline-shot" src="shots/3-reports.png" alt="Cash flow by month for six months" width="1920" height="1080" loading="lazy" />
+        </article>
+
+        <article class="step" data-shot="dark" data-screen="Budget" data-focus="0,0,1920,1080">
+          <p class="kicker">After dark</p>
+          <h3>Easy on the eyes at the end of the day</h3>
+          <p>A dark look, larger text if you want it, every button reachable from the keyboard, and undo for
+            everything you do.</p>
+          <img class="inline-shot" src="shots/8-budget-dark.png" alt="The budget in the dark look" width="1920" height="1080" loading="lazy" />
+        </article>
+      </div>
+    </section>
+
+    <section class="yours" id="yours" aria-labelledby="yours-title">
+      <h2 id="yours-title">On your terms: your money stays on your computer.</h2>
+      <div class="promises">
+        <div>
+          <h3>Nothing to sign up for</h3>
+          <p>No account, no password, no advertising and no analytics. Open it and start.</p>
+        </div>
+        <div>
+          <h3>Backed up as you go</h3>
+          <p>Automatic backups beside your budget, plus copies to a folder you choose, such as one in OneDrive.</p>
+        </div>
+        <div>
+          <h3>Online only for prices</h3>
+          <p>The app goes online only to read share prices and exchange rates, and nothing else.
+            <a href="privacy.html">Read the privacy policy</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <h2 id="cta-title">Ready to budget on your timeline?</h2>
+      <p>Already using Real Budget on another computer? Save a backup there, then choose
+        <strong>Bring a budget I already have</strong> on this one.</p>
+      <a class="get-btn on-light" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span><b>Get Real Budget</b><small>Free from the Microsoft Store</small></span>
+      </a>
+    </section>
+  </main>
+
+  <!-- site-foot -->
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-about">
+        <a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+        <p>A budget on your timeline, on your terms. Free for Windows 10 and 11.</p>
+        <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+      </div>
+      <div><h2>The app</h2><ul><li><a href="./#tour">Tour</a></li><li><a href="docs/">Guides</a></li><li><a href="coming.html">What's coming</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="contact.html">Contact</a></li><li><a href="contact.html?topic=idea">Suggest a feature</a></li><li><a href="contact.html?topic=problem">Report a problem</a></li></ul></div>
+      <div><h2>About</h2><ul><li><a href="privacy.html">Privacy</a></li><li><a href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Microsoft Store</a></li></ul></div>
+    </div>
+    <p class="foot-copy">© 2026 Saturday Software</p>
+  </footer>
+  <!-- /site-foot -->
+</body>
+</html>

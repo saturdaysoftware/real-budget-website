@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Importing trades · Real Budget guides</title>
+  <meta name="description" content="Bring in a CSV of trades from your broker, check the review, and skip anything already there." />
+  <meta name="theme-color" content="#102e33" />
+  <link rel="icon" href="../icon.png" />
+  <link rel="stylesheet" href="../chrome.css" />
+  <link rel="stylesheet" href="docs.css" />
+  <script src="search-index.js" defer></script>
+  <script src="docs.js" defer></script>
+  <script src="../chrome.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the guide</a>
+  <header class="site-bar bar">
+    <button class="menu" type="button" aria-label="All guides" aria-expanded="false" aria-controls="side"><span></span></button>
+    <a class="brand" href="../"><img src="../icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Site"><a href="./" aria-current="page">Guides</a><a href="../coming.html">What's coming</a><a href="../privacy.html">Privacy</a><a href="../contact.html">Contact</a></nav>
+    <div class="search" role="search">
+      <input id="q" type="search" placeholder="Search the guides" aria-label="Search the guides" autocomplete="off" />
+      <kbd class="slash" aria-hidden="true">/</kbd>
+      <ul id="results" class="results" role="listbox" aria-label="Results" hidden></ul>
+    </div>
+    <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+    
+  </header>
+  <div class="layout">
+    <nav class="side" id="side" aria-label="All guides"><div class="side-site"><a href="../">Home</a><a href="../coming.html">What's coming</a><a href="../privacy.html">Privacy</a><a href="../contact.html">Contact</a></div><div class="side-group"><p class="side-title">Getting started</p><ul><li><a href="start-here.html">Your first budget</a></li></ul></div><div class="side-group"><p class="side-title">Budgeting</p><ul><li><a href="budgets.html">Budgets run on your timeline</a></li><li><a href="ready.html">Tell your money where to go</a></li><li><a href="plan.html">Your budget plan and checklist</a></li><li><a href="schedules.html">Schedules: bills and income</a></li><li><a href="rules.html">Rules fill things in for you</a></li><li><a href="reports.html">Reports</a></li></ul></div><div class="side-group"><p class="side-title">Accounts</p><ul><li><a href="accounts.html">Accounts and their types</a></li><li><a href="transactions.html">Adding transactions</a></li><li><a href="cards.html">Credit cards, loans and refunds</a></li><li><a href="import.html">Importing a bank statement</a></li><li><a href="reconcile.html">Reconciling with your bank</a></li></ul></div><div class="side-group"><p class="side-title">Investments</p><ul><li><a href="invest.html">Investment accounts</a></li><li><a href="trades.html">Trades, fees and dividends</a></li><li><a href="tradeimport.html" aria-current="page">Importing trades</a></li><li><a href="prices.html">Prices: which exchanges work</a></li><li><a href="crypto.html">Crypto</a></li><li><a href="currencies.html">Other currencies and exchange rates</a></li><li><a href="activity.html">Finding trades</a></li></ul></div><div class="side-group"><p class="side-title">Your data</p><ul><li><a href="backups.html">Backups, files and the export</a></li><li><a href="moving.html">Moving to another computer</a></li><li><a href="privacy.html">Privacy and the app lock</a></li><li><a href="keys.html">Keyboard shortcuts and search</a></li></ul></div></nav>
+    <main id="content"><article class="guide">
+  <p class="crumb"><a href="./">Guides</a> <span aria-hidden="true">›</span> Investments</p>
+  <h1>Importing trades</h1>
+  <p class="summary">Bring in a CSV of trades from your broker, check the review, and skip anything already there.</p>
+  <p>If your broker gives you a file of your trades, import it instead of typing each one.</p>
+<h2 id="import-a-file-of-trades">Import a file of trades</h2>
+<ol class="steps"><li>On the investment account, press <strong>Import</strong> and choose a CSV of your trades.</li><li>Columns are found by their names (Date, Type, Symbol, Quantity, Price, Fees and so on), so a broker's file usually works as it is.</li><li>Check the review: each trade is <strong>new</strong>, <strong>already there</strong>, or shows why it can't be imported.</li><li>Choose where the money came from, and import.</li></ol>
+<figure><img src="img/trade-import.png" alt="Importing trades: choose a CSV, or download a template" loading="lazy" /><figcaption>Importing trades: choose a CSV, or download a template</figcaption></figure>
+<h2 id="holdings-it-adds">Holdings it adds</h2>
+<p>A symbol not in the account yet becomes a new holding. One on the TTSE's or the US lists is set up from them: a US stock in US$, with its name. A symbol with its exchange in front is added on that exchange, in its currency: <code>BSE:CIBC</code> from the BSE's list, <code>LSE:TSCO</code> in pounds (taken to be priced in pence, as most London shares are), <code>TSX:SHOP</code> in Canadian dollars, and <code>CRYPTO:ETH</code> as the biggest coin with that symbol on CoinGecko, in US$. See <a href="prices.html">Prices: which exchanges work</a>.</p>
+<p>For any other symbol, the review asks which currency the file's prices are in (your money, or another), as the app can't tell. Its prices are then typed in (or valued at its last trade until you do).</p>
+<h2 id="the-template">The template</h2>
+<p><strong>Download a template</strong> gives you a CSV with the columns Real Budget expects. Use it if your broker's file doesn't import, or to type up past trades in a spreadsheet and bring them all in at once.</p>
+<h2 id="already-there">Already there</h2>
+<p>Trades you've already entered are recognised, so importing a file that overlaps an earlier one only adds the new trades.</p>
+<h2 id="from-the-excel-export-and-back">From the Excel export and back</h2>
+<p>The <strong>Trades</strong> sheet of Real Budget's Excel export uses the same columns, so it imports straight back. See <a href="backups.html">Backups, files and the export</a>.</p>
+  <section class="see" aria-labelledby="see-title"><h2 id="see-title">See also</h2><ul><li><a href="trades.html"><strong>Trades, fees and dividends</strong><span>Buys, sales, dividends and reinvestments, TTSE and other fees, orders filled at more than one price, and where the money came from.</span></a></li><li><a href="backups.html"><strong>Backups, files and the export</strong><span>Automatic backups, a copy in OneDrive or another folder, restoring, separate files, and Export to Excel.</span></a></li><li><a href="import.html"><strong>Importing a bank statement</strong><span>Bring in your bank's CSV, OFX, QFX or QIF file, check every line, and never import the same one twice.</span></a></li></ul></section>
+  <nav class="pager" aria-label="Previous and next guide">
+    <a class="prev" href="trades.html"><span>Previous</span>Trades, fees and dividends</a>
+    <a class="next" href="prices.html"><span>Next</span>Prices: which exchanges work</a>
+  </nav>
+</article></main>
+    <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#import-a-file-of-trades">Import a file of trades</a></li><li><a href="#holdings-it-adds">Holdings it adds</a></li><li><a href="#the-template">The template</a></li><li><a href="#already-there">Already there</a></li><li><a href="#from-the-excel-export-and-back">From the Excel export and back</a></li></ul></nav>
+  </div>
+  <p class="missing">Something missing from the guides? <a href="../contact.html?topic=idea">Tell us</a>.</p>
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-about">
+        <a class="brand" href="../"><img src="../icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+        <p>A budget on your timeline, on your terms. Free for Windows 10 and 11.</p>
+        <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+      </div>
+      <div><h2>The app</h2><ul><li><a href=".././#tour">Tour</a></li><li><a href="../docs/">Guides</a></li><li><a href="../coming.html">What's coming</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="../contact.html">Contact</a></li><li><a href="../contact.html?topic=idea">Suggest a feature</a></li><li><a href="../contact.html?topic=problem">Report a problem</a></li></ul></div>
+      <div><h2>About</h2><ul><li><a href="../privacy.html">Privacy</a></li><li><a href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Microsoft Store</a></li></ul></div>
+    </div>
+    <p class="foot-copy">© 2026 Saturday Software</p>
+  </footer>
+</body>
+</html>

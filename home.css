@@ -427,31 +427,9 @@ kbd { font: 600 0.85em var(--text); border: 1px solid var(--line); border-bottom
 .tl-seg.open { background: repeating-linear-gradient(135deg, #b9d6d0 0 4px, transparent 4px 7px); }
 .tl-ends { display: flex; justify-content: space-between; margin-top: 6px; font-size: 12px; color: #6a7b7e; }
 
-/* ---------------------------------------------------------------- the download button (opens the Microsoft Store) */
-.get-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-  padding: 14px 26px 14px 20px;
-  border-radius: 14px;
-  background: var(--mint);
-  color: var(--teal-deep);
-  text-decoration: none;
-  line-height: 1.2;
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.35) inset, 0 10px 24px -12px rgba(0, 0, 0, 0.55);
-  transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
-}
-.get-btn b { display: block; font: 700 21px/1.15 var(--display); letter-spacing: -0.01em; }
-.get-btn small { display: block; margin-top: 3px; font: 500 14px/1.2 var(--text); opacity: 0.8; }
-.get-btn svg { flex: none; }
-.get-btn:hover { background: #8fe3d7; transform: translateY(-2px); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.35) inset, 0 14px 28px -12px rgba(0, 0, 0, 0.6); }
-.get-btn:active { transform: none; }
-.get-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
-.get-btn.on-light { background: var(--teal); color: #fff; box-shadow: 0 10px 24px -14px rgba(16, 46, 51, 0.7); }
-.get-btn.on-light:hover { background: var(--teal-deep); }
-.get-btn.on-light:focus-visible { outline-color: var(--mint-ink); }
+/* ---------------------------------------------------------------- the Microsoft Store badge and the words under it */
+.get ms-store-badge { display: block; min-height: 64px; }
 .get p { line-height: 1.45; }
-@media (prefers-reduced-motion: reduce) { .get-btn, .get-btn:hover { transition: none; transform: none; } }
 
 /* ---------------------------------------------------------------- the exchanges under stocks and shares */
 .exchanges { margin: 0.6em 0 0; padding-left: 1.1em; }
